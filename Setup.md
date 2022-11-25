@@ -1,5 +1,3 @@
-# Setup
-
 The learning environment consists of two parts, the Unity project in which the learning environment is created and run, and the gamification engine running in the background supporting the gamification features. In order to play the game, the gamification engine is required to run in the background.
 
 ## Requirements
