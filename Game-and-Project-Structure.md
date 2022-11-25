@@ -1,5 +1,3 @@
-# Game and Project Structure
-
 The project consists of three major parts, the game's lobby, the Hangman-related contents, and the multi-viewpoint modelling environment.
 
 ## Start Screen and Game Lobby
