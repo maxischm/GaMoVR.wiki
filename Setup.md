@@ -14,7 +14,11 @@ The learning environment consists of two parts, the Unity project in which the l
 
 ## Gamification Engine Setup
 
-1. Start the Gamification Engine following the instructions in their [Wiki](https://github.com/smartcommunitylab/smartcampus.gamification/wiki/Setup/74e32fcfb91ba884d8ece9c22738a78aaa5edd08). Note: this is an old version that was last used during the development of GaMoVR. The instructions have not been updated and tested with newer versions of the gamification engine! 
+1. Start the Gamification Engine following the instructions in their [Wiki](https://github.com/smartcommunitylab/smartcampus.gamification/wiki/Setup/74e32fcfb91ba884d8ece9c22738a78aaa5edd08). 
+
+Note: this is an old version that was last used during the development of GaMoVR. The instructions have not been updated and tested with newer versions of the gamification engine! 
+
+The version used during development of GaMoVR can be found in this [commit](https://github.com/smartcommunitylab/smartcampus.gamification/tree/3b98430cc0d4e12d454c264412ab25a247356163).
 
 In addition to the steps listed there, add the following line to the `gamification.env` file:
 ```
